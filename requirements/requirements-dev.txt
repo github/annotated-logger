@@ -87,7 +87,7 @@ pytest-randomly==5.0.0
     # via hatch.envs.dev
 python-dateutil==3.0.0
     # via freezegun
-python-discovery==1.9.7
+python-discovery==1.9.9
     # via virtualenv
 python-json-logger==4.2.0
     # via hatch.envs.dev
@@ -111,5 +111,5 @@ tzdata==2026.6
     # via python-dateutil
 urllib3==2.8.0
     # via requests
-virtualenv==21.15.13
+virtualenv==21.15.14
     # via pre-commit
