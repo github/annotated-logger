@@ -11,7 +11,7 @@ certifi==2026.11.20
     # via requests
 charset-normalizer==3.5.3
     # via requests
-idna==3.20
+idna==3.21
     # via requests
 makefun==1.16.0
     # via hatch.envs.default
