@@ -29,7 +29,7 @@ coverage==7.16.2
     # via
     #   hatch.envs.dev
     #   pytest-cov
-distlib==0.4.4
+distlib==0.4.5
     # via virtualenv
 filelock==4.2.1
     # via
@@ -39,7 +39,7 @@ freezegun==1.5.5
     # via pytest-freezer
 identify==2.6.20
     # via pre-commit
-idna==3.20
+idna==3.22
     # via requests
 iniconfig==2.3.1
     # via pytest
@@ -79,7 +79,7 @@ pytest-cov==7.1.0
     # via hatch.envs.dev
 pytest-freezer==0.4.9
     # via hatch.envs.dev
-pytest-github-actions-annotate-failures==0.4.2
+pytest-github-actions-annotate-failures==0.4.3
     # via hatch.envs.dev
 pytest-mock==3.17.0
     # via hatch.envs.dev
@@ -87,11 +87,11 @@ pytest-randomly==5.0.0
     # via hatch.envs.dev
 python-dateutil==3.0.0
     # via freezegun
-python-discovery==1.9.7
+python-discovery==1.9.14
     # via virtualenv
 python-json-logger==4.2.0
     # via hatch.envs.dev
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via pre-commit
 requests==2.34.2
     # via
@@ -99,7 +99,7 @@ requests==2.34.2
     #   requests-mock
 requests-mock==1.12.1
     # via hatch.envs.dev
-ruff==0.17.6
+ruff==0.17.8
     # via hatch.envs.dev
 six==1.17.0
     # via python-dateutil
@@ -109,7 +109,7 @@ typing-extensions==4.16.0
     #   pyright
 tzdata==2026.6
     # via python-dateutil
-urllib3==2.8.0
+urllib3==2.8.1
     # via requests
-virtualenv==21.15.13
+virtualenv==21.18.1
     # via pre-commit
